@@ -1,0 +1,12 @@
+//Write a C program to print all natural numbers in reverse from n to 1 using for loop
+
+#include <stdio.h>
+int main(){
+	int n, i;
+	printf("Enter the number to start backward counting from:\n");
+	scanf("%d", &n);
+	for(i=n; i>=1; i--){
+		printf("%d\n", i);
+	}
+	return 0;
+}
